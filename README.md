@@ -1,16 +1,15 @@
-## Hi there 👋
+# Good morning, I'm ScarletWave43 🔥
 
-<!--
-**ScarletWave43/ScarletWave43** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Test automation engineer · Making developer tools
 
-Here are some ideas to get you started:
+Morning! Currently learning Julia | Cloud engineer | Go | swimming & coffee 📷 📝
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Things I'm into:** developer tooling, performance and automation
+
+**Things I build with:** C++, Julia, OCaml, TypeScript, Rust & WebAssembly, Java & Kotlin
+
+**Currently:** Building a tiny web service; Exploring APIs.
+
+**Who am I:** Test automation engineer · Dart.
+
+Happy coding!
